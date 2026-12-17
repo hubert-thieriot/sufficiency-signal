@@ -2,20 +2,21 @@
 #
 # Broad on purpose: readers narrow it. Measured 12 December 2026 on 242 federal and
 # 273 cantonal labelled texts: finds 79% of what is on topic (90% range 66-91), and
-# 29% of what it keeps is on topic (17-47). The cut-offs were chosen on those texts.
+# 29% of what it keeps is on topic (17-47). The cut-offs were chosen on those texts,
+# under an earlier calibration; with this one, 20 of 29 on-topic cantonal texts are found.
 confirm_z: 0      # a phrase needs at least average closeness in meaning
 alone_z: 1.75     # strong closeness needs no phrase
 max_words: 200
 
-# Mean and spread of raw scores on random texts of each collection, Cohere embed-v4.0.
-# Measured with a different passage cutter than this package's: re-measure with
-# sufficiency_signal.filter.calibrate before trusting borderline verdicts.
+# Mean and spread of raw scores on random texts of each collection, Cohere embed-v4.0,
+# measured 17 December 2026 with scripts/calibrate.py: 300 federal items since 2020 (each
+# in de, fr, it) and 589 recent cantonal and city items. Italian cantonal rests on 62 texts.
 calibration:
   cantonal:
-    de: {mu: 0.296753, sigma: 0.059475}
-    fr: {mu: 0.320484, sigma: 0.060767}
-    it: {mu: 0.293404, sigma: 0.049855}
+    de: {mu: 0.308307, sigma: 0.065292}  # n=406
+    fr: {mu: 0.322867, sigma: 0.068612}  # n=121
+    it: {mu: 0.314005, sigma: 0.047002}  # n=62
   federal:
-    de: {mu: 0.267535, sigma: 0.059067}
-    fr: {mu: 0.312022, sigma: 0.053407}
-    it: {mu: 0.266909, sigma: 0.053275}
+    de: {mu: 0.253475, sigma: 0.05786}  # n=300
+    fr: {mu: 0.297105, sigma: 0.057373}  # n=300
+    it: {mu: 0.233611, sigma: 0.063219}  # n=300
