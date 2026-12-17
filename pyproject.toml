@@ -1,0 +1,15 @@
+[project]
+name = "sufficiency-signal"
+version = "0.0.1"
+description = "How Swiss politics argues about using less"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["sufficiency_signal*"]

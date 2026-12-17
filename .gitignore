@@ -1,0 +1,11 @@
+# Results and data stay out of this repository
+results/
+data/
+*.jsonl
+*.parquet
+*.csv
+
+.env
+__pycache__/
+*.egg-info/
+.venv/
