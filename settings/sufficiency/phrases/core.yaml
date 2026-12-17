@@ -1,0 +1,260 @@
+name: swiss-sufficiency
+description: |
+  Gate for swiss-sufficiency (Prototype Fund "Sufficiency Signal"). v0.1, 2026-12-11.
+
+    relevant_if = explicit OR housing OR energy OR mobility OR consumption OR food OR economy
+
+  Every facet stands alone: each phrase already says "use less" of something.
+  `explicit` names sufficiency; the others catch it when the word is absent.
+  One facet per domain shows a tester which domain a hit came from.
+
+  Read against 21,545 federal parliament items. Dropped as noise: Kostenwahrheit /
+  wahre Kosten (transport and health finance), Werbeverbot (tobacco), décroissant
+  (descending), Tempo 30, planetare Grenzen, surconsommation (medicine), Privatjet,
+  sous-occupation, food waste in passing, bare sobriété (alcohol, style).
+  Never: "suffizient*" (Swiss German for adequate), "suffisance", bare "Verzicht",
+  "Genügsamkeit" (spa hotels).
+relevant_if:
+  any_of:
+    - explicit
+    - housing
+    - energy
+    - mobility
+    - consumption
+    - food
+    - economy
+language_scope:
+  single_word_terms: document_language
+  multi_word_terms: all_languages
+  unscoped_languages: []
+facets:
+  explicit:
+    terms_by_language:
+      de:
+        - Suffizienz*
+        - Energiesuffizienz
+        - Wohnsuffizienz
+        - Konsumverzicht
+        - Strategie des Genug
+        - genügsamer Lebensstil
+        - genügsame Lebensweise
+        - ressourcenschonender Lebensstil
+      fr:
+        - frugalité
+        - moins mais mieux
+        - mode de vie sobre
+        - modes de vie sobres
+        - sobriété énergétique
+        - sobriété numérique
+        - sobriété foncière
+        - sobriété carbone
+        - politique de sobriété
+        - mesures de sobriété
+        - sobriété et efficacité
+        - efficacité et sobriété
+      it:
+        - sobrietà energetica
+        - sufficienza energetica
+        - consumare meno
+  housing:
+    terms_by_language:
+      de:
+        - Wohnfläche pro Kopf
+        - Wohnfläche pro Person
+        - Wohnflächenverbrauch*
+        - Wohnflächenkonsum
+        - Pro-Kopf-Wohnfläche
+        - Belegungsvorschrift*
+        - Mindestbelegung*
+        - Wohnungstausch
+        - Wohnraumtausch
+        - Unterbelegung
+        - unterbelegte Wohnung*
+        - Generationenwohnen
+        - gemeinschaftliches Wohnen
+        - Zersiedelungsinitiative
+        - Umbau statt Neubau
+        - umbauen statt abreissen
+        - Abrissmoratorium
+        - Wiederverwendung von Bauteilen
+        - Wohnungstauschbörse
+        - Clusterwohnung*
+        - Wohnraumverbrauch
+        - Mehrgenerationenwohnen
+        - Bestand statt Neubau
+      fr:
+        - surface habitable par personne
+        - surface habitable par habitant
+        - surface de logement par personne
+        - surface par habitant
+        - échange d'appartements
+        - échange de logements
+        - échanges d'appartements
+        - échanges de logements
+        - échange de logement
+        - taux d'occupation des logements
+        - logement intergénérationnel
+        - habitat participatif
+        - rénover plutôt que démolir
+        - colocation intergénérationnelle
+        - habitat intergénérationnel
+        - logements intergénérationnels
+      it:
+        - superficie abitativa pro capite
+        - scambio di appartamenti
+  energy:
+    terms_by_language:
+      de:
+        - Energie sparen
+        - Strom sparen
+        - Energiesparen
+        - Stromsparen
+        - Energiesparkampagne*
+        - Energiesparmassnahme*
+        - Stromsparmassnahme*
+        - Sparappell*
+        - Verbrauchsreduktion
+        - Reduktion des Energieverbrauchs
+        - Reduktion des Stromverbrauchs
+        - Energieverbrauch senken
+        - Stromverbrauch senken
+        - Senkung des Energieverbrauchs
+        - Senkung des Stromverbrauchs
+        - weniger heizen
+        - Raumtemperatur senken
+        - 2000-Watt-Gesellschaft
+        - Energieverschwendung
+        - Stromverschwendung
+        - Leuchtreklame*
+        - nächtliche Beleuchtung
+        - Lichtlöschung
+        - Leuchtreklamen
+      fr:
+        - sobriété énergétique
+        - économiser l'énergie
+        - économiser l'électricité
+        - économies d'énergie
+        - économies d'électricité
+        - réduire la consommation d'énergie
+        - réduire la consommation d'électricité
+        - réduction de la consommation d'énergie
+        - réduction de la consommation d'électricité
+        - baisser le chauffage
+        - société à 2000 watts
+        - gaspillage d'énergie
+        - gaspillage énergétique
+        - extinction nocturne
+        - extinction de l'éclairage
+        - extinction des enseignes
+        - enseignes lumineuses
+      it:
+        - risparmio energetico
+        - risparmiare energia
+        - ridurre il consumo di energia
+  mobility:
+    terms_by_language:
+      de:
+        - weniger fliegen
+        - Flugverzicht
+        - Flugticketabgabe*
+        - Verkehrsvermeidung
+        - Verkehrsreduktion
+        - autofrei*
+        - Verzicht auf das Auto
+        - Verzicht aufs Auto
+        - Mobility-Pricing
+        - Mobility Pricing
+      fr:
+        - moins prendre l'avion
+        - taxe sur les billets d'avion
+        - quartier sans voiture
+        - quartiers sans voitures
+        - renoncer à la voiture
+        - tarification de la mobilité
+      it:
+        - tassa sui biglietti aerei
+  consumption:
+    terms_by_language:
+      de:
+        - Recht auf Reparatur
+        - Reparierbarkeit
+        - Reparaturbonus
+        - Repair-Café*
+        - geplante Obsoleszenz
+        - Wegwerfgesellschaft
+        - teilen statt besitzen
+        - Bibliothek der Dinge
+        - Leihbar
+        - Fast Fashion
+        - Konsumreduktion
+        - Überkonsum
+        - Werbefreiheit
+        - Reparaturcafé*
+        - Reparaturinitiative*
+        - Werbung im öffentlichen Raum
+        - kommerzielle Werbung
+        - Plakatwerbung
+        - Leihladen
+      fr:
+        - droit à la réparation
+        - réparabilité
+        - bonus réparation
+        - obsolescence programmée
+        - société du jetable
+        - mode éphémère
+        - économie du partage
+        - repair café
+        - repair cafés
+        - publicité commerciale
+        - affichage publicitaire
+        - bibliothèque d'objets
+      it:
+        - diritto alla riparazione
+        - obsolescenza programmata
+  food:
+    terms_by_language:
+      de:
+        - weniger Fleisch
+        - Fleischkonsum
+        - Fleischverzicht
+        - pflanzenbasierte Ernährung
+        - pflanzliche Ernährung
+        - Reduktion der Tierbestände
+        - pflanzenbasierte Menüs
+        - vegetarische Menüs
+        - vegane Menüs
+      fr:
+        - moins de viande
+        - consommation de viande
+        - alimentation végétale
+        - menus végétariens
+        - menu végétarien
+      it:
+        - consumo di carne
+        - meno carne
+  economy:
+    terms_by_language:
+      de:
+        - Postwachstum*
+        - Degrowth
+        - Wachstumskritik
+        - wachstumskritisch*
+        - Wachstumszwang
+        - Arbeitszeitverkürzung
+        - Vier-Tage-Woche
+        - 4-Tage-Woche
+        - Umweltverantwortungsinitiative
+        - Doughnut-Ökonomie
+        - Donut-Ökonomie
+        - Arbeitszeitreduktion
+      fr:
+        - post-croissance
+        - postcroissance
+        - décroissance économique
+        - réduction du temps de travail
+        - semaine de quatre jours
+        - semaine de 4 jours
+        - initiative pour la responsabilité environnementale
+      it:
+        - decrescita
+        - riduzione dell'orario di lavoro

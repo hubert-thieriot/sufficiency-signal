@@ -1,0 +1,141 @@
+name: swiss-sufficiency-wide
+description: |
+  Broad phrases for swiss-sufficiency, read only where the gate's embedding stage
+  confirms each hit. On their own they are a third on topic: never use them
+  without it. Built from the development labels of 2026-12-11
+  (labelled parliamentary texts).
+relevant_if:
+  any_of: [housing, energy, mobility, consumption, food, economy]
+language_scope:
+  single_word_terms: document_language
+  multi_word_terms: all_languages
+  unscoped_languages: []
+facets:
+  housing:
+    terms_by_language:
+      de:
+        - flächeneffizien*
+        - wohnflächeneffizien*
+        - wohnraumeffizien*
+        - Unternutzung von Wohn*
+        - Wohnraum besser nutz*
+        - Wohnraum effizienter nutz*
+        - Wohnmobilität
+        - angemessenen Belegung
+        - zu grosse Wohnung*
+        - zu grossen Wohnung*
+        - Abbruch auf Vorrat
+        - kein Abbruch
+        - keinen Abbruch
+        - Zwischennutzung*
+        - Bestand erhalten
+        - Umbau statt
+        - Ersatzneubau*
+      fr:
+        - réaffectation de bâtiments
+        - logements sous-occupés
+      it:
+        - alloggi sottoutilizzati
+  energy:
+    terms_by_language:
+      de:
+        - Stromspar*
+        - Energiespar*
+        - Sparvereinbarung*
+        - Sparpläne*
+        - Sparkampagne*
+        - Sparappell*
+        - Stromverschwendung*
+        - Energieverschwendung*
+        - Nachtbeleuchtung*
+        - Fassadenbeleuchtung*
+        - Strassenbeleuchtung*
+        - Lichtverschmutzung*
+        - Rechenzentrum
+        - Rechenzentren
+      fr:
+        - réduction de la consommation
+        - réduire la consommation
+        - réduire leur consommation
+        - réduire notre consommation
+        - réduire sa consommation
+        - économie d'énergie
+        - économies d'énergie
+        - économiser l'énergie
+        - gaspillage d'énergie
+        - extinction
+        - pollution lumineuse
+        - énergivore*
+        - centre de données
+        - centres de données
+      it:
+        - inquinamento luminoso
+        - centri di calcolo
+  mobility:
+    terms_by_language:
+      de:
+        - Kapazitätsausbau
+        - Autobahnausbau*
+        - Kurzstreckenfl*
+        - Flugreisen
+        - Zug statt Flug*
+        - Zug gegen Flug*
+      fr:
+        - trafic aérien
+        - vols aériens
+      it:
+        - traffico aereo
+  consumption:
+    terms_by_language:
+      de:
+        - Lebensdauer
+        - Wegwerfgesellschaft*
+        - Obsoleszenz
+        - Reparierbarkeit
+        - Langlebigkeit
+        - Konsumverhalten*
+        - Überkonsum*
+        - nachhaltigen Konsum
+        - nachhaltiger Konsum
+      fr:
+        - surtourisme
+        - consumérisme
+        - prévention des déchets
+        - réutilisable
+        - réutilisables
+        - réemploi
+        - durée de vie
+        - réparation
+        - réparations
+      it:
+        - riparazione
+  food:
+    terms_by_language:
+      de:
+        - Ernährungsempfehlung*
+        - Fleischkonsum*
+        - weniger Fleisch
+        - weniger tierische
+        - tierischen Nahrungsmitteln
+        - Absatzförderung von Fleisch
+        - Absatzförderung für Fleisch
+        - Billigfleisch
+        - Speiseplan
+        - pflanzliche Ernährung
+        - pflanzlichen Ernährung
+        - vegetarisch*
+      fr:
+        - consommation de viande
+        - végétarien*
+      it:
+        - consumo di carne
+  economy:
+    terms_by_language:
+      de:
+        - jenseits von Wachstum
+        - Wirtschaftswachstum*
+      fr:
+        - finitude
+        - réduction des besoins
+      it:
+        - crescita illimitata

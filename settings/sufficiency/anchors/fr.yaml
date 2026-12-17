@@ -1,0 +1,39 @@
+explicit:
+  descriptors: ["Sobriété, suffisance : vivre bien avec moins, réduire ses besoins"]
+  examples: ["Le Conseil d'Etat est prié de montrer comment encourager la sobriété, à côté de l'efficacité et des énergies renouvelables."]
+housing:
+  descriptors: ["Moins de surface habitable par personne, logements plus petits, échange d'appartements, logements sous-occupés"]
+  examples: ["Beaucoup de personnes âgées vivent seules dans un logement trop grand ; une bourse d'échange leur permettrait d'en trouver un plus petit."]
+buildings:
+  descriptors: ["Conserver et réaffecter les bâtiments existants plutôt que démolir et reconstruire"]
+  examples: ["Plutôt que de démolir l'école pour en construire une neuve, il faut rénover et réutiliser le bâtiment existant."]
+land:
+  descriptors: ["Limiter la consommation de sol et les zones à bâtir, stopper le mitage du territoire"]
+  examples: ["La surface urbanisée ne doit plus s'étendre ; le sol est une ressource limitée qu'il faut utiliser avec mesure."]
+energy:
+  descriptors: ["Consommer moins d'énergie, économies d'électricité, baisser le chauffage, éteindre l'éclairage la nuit"]
+  examples: ["La commune devrait éteindre l'éclairage public et les vitrines la nuit afin d'économiser l'électricité."]
+digital:
+  descriptors: ["Limiter la consommation électrique des centres de données, sobriété numérique"]
+  examples: ["La consommation des nouveaux centres de données doit être plafonnée."]
+flying:
+  descriptors: ["Prendre moins l'avion, limiter le trafic aérien, taxe sur les billets d'avion, le train plutôt que l'avion"]
+  examples: ["L'administration devrait renoncer aux vols de courte distance et privilégier le train pour les voyages de service."]
+cars:
+  descriptors: ["Réduire le trafic automobile, quartiers sans voitures, pas d'élargissement des autoroutes"]
+  examples: ["Au lieu de construire de nouvelles routes et places de parc, il faut diminuer le trafic motorisé."]
+consumption:
+  descriptors: ["Consommer moins, lutter contre la surconsommation et la mode jetable, limiter la publicité"]
+  examples: ["La publicité commerciale dans l'espace public doit être restreinte car elle pousse à la consommation."]
+repair:
+  descriptors: ["Réparer, prolonger la durée de vie, partager et emprunter plutôt qu'acheter du neuf, réemploi"]
+  examples: ["Un bonus réparation inciterait la population à faire réparer ses appareils plutôt qu'à les remplacer."]
+waste:
+  descriptors: ["Éviter le gaspillage d'énergie, de ressources et de nourriture"]
+  examples: ["Du mobilier et des denrées encore utilisables sont jetés ; ce gaspillage doit cesser."]
+food:
+  descriptors: ["Manger moins de viande, alimentation végétale, réduire le cheptel"]
+  examples: ["Les cantines publiques devraient proposer davantage de menus végétariens et moins de viande."]
+economy:
+  descriptors: ["Prospérité sans croissance, limiter la croissance, réduire le temps de travail"]
+  examples: ["Notre économie dépend d'une croissance sans fin alors que les ressources de la planète sont limitées."]

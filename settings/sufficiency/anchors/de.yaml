@@ -1,0 +1,39 @@
+explicit:
+  descriptors: ["Suffizienz: mit weniger gut leben, den eigenen Bedarf senken"]
+  examples: ["Der Regierungsrat wird gebeten aufzuzeigen, wie Suffizienz neben Effizienz und erneuerbaren Energien gefördert werden kann."]
+housing:
+  descriptors: ["Weniger Wohnfläche pro Person, kleinere Wohnungen, Wohnungstausch, unternutzten Wohnraum besser nutzen"]
+  examples: ["Viele ältere Menschen leben allein in zu grossen Wohnungen; ein Wohnungstausch soll es ihnen erleichtern, in eine kleinere umzuziehen."]
+buildings:
+  descriptors: ["Bestehende Gebäude erhalten und umnutzen statt abreissen und neu bauen"]
+  examples: ["Statt das Schulhaus abzubrechen und durch einen Neubau zu ersetzen, soll der Bestand saniert und weiter genutzt werden."]
+land:
+  descriptors: ["Bodenverbrauch und Bauzonen begrenzen, Zersiedelung stoppen, massvoll wachsen"]
+  examples: ["Die Siedlungsfläche soll nicht weiter wachsen; wir müssen mit dem vorhandenen Boden haushälterisch umgehen."]
+energy:
+  descriptors: ["Weniger Energie verbrauchen, Strom sparen, Raumtemperatur senken, Beleuchtung nachts abschalten"]
+  examples: ["Die Gemeinde soll die Strassenbeleuchtung und die Fassadenbeleuchtung in der Nacht ausschalten, um Strom zu sparen."]
+digital:
+  descriptors: ["Stromverbrauch von Rechenzentren und Digitalisierung begrenzen"]
+  examples: ["Der Stromhunger neuer Rechenzentren soll mit einer Obergrenze eingeschränkt werden."]
+flying:
+  descriptors: ["Weniger fliegen, Flugverkehr begrenzen, Flugticketabgabe, Zug statt Flug"]
+  examples: ["Die Verwaltung soll auf Kurzstreckenflüge verzichten und für Dienstreisen den Zug nehmen."]
+cars:
+  descriptors: ["Weniger Autoverkehr, autofreies Wohnen, kein Ausbau von Autobahnen, Verkehr vermeiden"]
+  examples: ["Anstatt neue Strassen und Parkplätze zu bauen, soll der motorisierte Verkehr insgesamt reduziert werden."]
+consumption:
+  descriptors: ["Weniger Konsum, Überkonsum und Fast Fashion bekämpfen, Werbung einschränken"]
+  examples: ["Kommerzielle Plakatwerbung im öffentlichen Raum soll eingeschränkt werden, weil sie den Konsum anheizt."]
+repair:
+  descriptors: ["Geräte reparieren, länger nutzen, teilen und ausleihen statt neu kaufen, gegen die Wegwerfgesellschaft"]
+  examples: ["Mit einem Reparaturbonus sollen defekte Geräte repariert und länger genutzt statt ersetzt werden."]
+waste:
+  descriptors: ["Verschwendung von Energie, Ressourcen und Lebensmitteln vermeiden"]
+  examples: ["Noch brauchbare Möbel und Lebensmittel werden vernichtet; diese Verschwendung muss aufhören."]
+food:
+  descriptors: ["Weniger Fleisch essen, pflanzliche Ernährung, Tierbestände reduzieren"]
+  examples: ["In den öffentlichen Kantinen soll es mehr vegetarische Menüs und weniger Fleisch geben."]
+economy:
+  descriptors: ["Wohlstand ohne Wachstum, Wachstum begrenzen, Arbeitszeit verkürzen"]
+  examples: ["Unser Wirtschaftssystem ist auf stetiges Wachstum angewiesen, doch die Ressourcen des Planeten sind endlich."]
