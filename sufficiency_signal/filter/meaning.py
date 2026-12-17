@@ -83,14 +83,23 @@ class CohereEmbedder:
     def _embed(self, texts: Sequence[str], input_type: str) -> np.ndarray:
         rows = []
         for i in range(0, len(texts), self._batch):
-            r = self._http.post(self.URL, timeout=120, headers={"Authorization": f"Bearer {self._key}"},
-                                json={"model": "embed-v4.0", "texts": list(texts[i:i + self._batch]),
-                                      "input_type": input_type, "embedding_types": ["float"]})
-            r.raise_for_status()
-            body = r.json()
+            body = self._post({"model": "embed-v4.0", "texts": list(texts[i:i + self._batch]),
+                               "input_type": input_type, "embedding_types": ["float"]})
             rows.extend(body["embeddings"]["float"])
             self.tokens += int((body.get("meta") or {}).get("billed_units", {}).get("input_tokens") or 0)
         return np.asarray(rows, dtype=np.float64)
+
+    def _post(self, payload: dict, attempts: int = 5) -> dict:
+        """POST with back-off on rate limits and server errors (Cohere answers 429 and 5xx under load)."""
+        import time
+
+        for attempt in range(attempts):
+            r = self._http.post(self.URL, timeout=120, json=payload, headers={"Authorization": f"Bearer {self._key}"})
+            if r.status_code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
+                r.raise_for_status()
+                return r.json()
+            time.sleep(2 ** attempt * 3)
+        raise RuntimeError("unreachable")
 
     def documents(self, texts):
         return self._embed(texts, "search_document")
