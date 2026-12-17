@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 from ..collect.openparldata import OpenParlData
+from .authors import fix_encoding
 
 
 @dataclass(frozen=True)
@@ -32,10 +33,10 @@ def members(client: OpenParlData, body_key: str, page: int = 200) -> list[Member
             party = r.get("party_harmonized") or r.get("party") or {}
             out.append(Member(
                 person_id=int(r["id"]),
-                fullname=(r.get("fullname") or "").strip(),
-                firstname=(r.get("firstname") or "").strip(),
-                lastname=(r.get("lastname") or "").strip(),
-                party=party.get("de") or next(iter(party.values()), None),
+                fullname=fix_encoding((r.get("fullname") or "").strip()),
+                firstname=fix_encoding((r.get("firstname") or "").strip()),
+                lastname=fix_encoding((r.get("lastname") or "").strip()),
+                party=fix_encoding(party.get("de") or next(iter(party.values()), None)),
                 body_key=body_key,
                 active=bool(r.get("active")),
             ))

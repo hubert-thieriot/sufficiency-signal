@@ -33,3 +33,10 @@ def test_initials_double_surname_and_repeated_records():
     m = r.match(Name("Dario Engeler", 0, 0))
     assert (m.member.person_id, m.how) == (5, "full name, several records")
     assert r.match(Name("Ch. Fischer", 0, 0)).member is None
+
+
+def test_fix_encoding():
+    from sufficiency_signal.people.authors import fix_encoding
+    assert fix_encoding("Die GrÃ¼ne") == "Die Grüne"
+    assert fix_encoding("Die Grünen") == "Die Grünen"
+    assert fix_encoding(None) is None

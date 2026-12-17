@@ -24,16 +24,26 @@ class Author:
     body_key: str
 
 
+def fix_encoding(text: Optional[str]) -> Optional[str]:
+    """Repair UTF-8 read as Latin-1 ("Die GrÃ¼ne" -> "Die Grüne"), which some sources hold."""
+    if text and "Ã" in text:
+        try:
+            return text.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            return text
+    return text
+
+
 def authors(affair: Affair) -> list[Author]:
     """The item's authors, first signatory first."""
     found = sorted((c for c in affair.contributors if c.role_de == AUTHOR_ROLE),
                    key=lambda c: (c.position is None, c.position or 0))
     out, seen = [], set()
     for c in found:
-        name = c.fullname or " ".join(x for x in (c.firstname, c.lastname) if x)
+        name = fix_encoding(c.fullname or " ".join(x for x in (c.firstname, c.lastname) if x))
         if not name or name in seen:
             continue
         seen.add(name)
-        party = c.party.get("de") or next(iter(c.party.values()), None)
+        party = fix_encoding(c.party.get("de") or next(iter(c.party.values()), None))
         out.append(Author(name, c.kind, party, c.person_id, affair.body_key))
     return out
